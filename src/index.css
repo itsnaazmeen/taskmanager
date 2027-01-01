@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+.app-frame { background: #d5cbff; }
+.app-bg { background: #f4f2ff; }
+
+/* Dark theme: swap the neutral palette and surface colours */
+.dark {
+  color-scheme: dark;
+  --color-black: #f2f2f7;
+  --color-neutral-100: #2c2c3a;
+  --color-neutral-200: #373746;
+  --color-neutral-300: #4a4a5a;
+  --color-neutral-400: #82829a;
+  --color-neutral-500: #a2a2b6;
+  --color-neutral-600: #bcbccb;
+  --color-neutral-900: #f2f2f7;
+}
+.dark .app-frame { background: #2a2350; }
+.dark .app-bg { background: #15151d; }
+.dark .bg-white { background-color: #1f1f29; }
+.dark dialog { background: #1f1f29; color: #f2f2f7; }
